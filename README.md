@@ -1,6 +1,6 @@
 # UI/UX Portfolio
 
-A collection of UI/UX case studies focused on solving real user problems through research, interaction design, visual design, and prototyping.
+A collection of UI/UX case studies created in Figma, demonstrating end-to-end design processes including user research, user flow, wireframing, high-fidelity UI design, and interactive prototyping.
 
 ---
 
@@ -19,8 +19,9 @@ Relay is a campus marketplace platform designed to help students buy, sell, and 
 * Created high-fidelity UI screens with clear visual hierarchy.
 * Built an interactive prototype demonstrating item listing, product discovery, and chat interactions.
 
-### Skills Used
+### Tools & Methods Used
 
+* Figma
 * User Research
 * User Flows
 * Information Architecture
@@ -49,8 +50,9 @@ Spinzy is a mobile application designed to simplify laundry service booking, sch
 * Developed a structured visual design system.
 * Built an interactive prototype and documented the complete design process.
 
-### Skills Used
+### Tools & Methods Used
 
+* Figma
 * User Research
 * Persona Development
 * User Journey Mapping
